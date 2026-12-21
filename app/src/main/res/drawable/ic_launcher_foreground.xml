@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft drop shadow slightly below the capsule -->
+    <group
+        android:translateY="2.5">
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="-45">
+            <path
+                android:fillColor="#33000000"
+                android:pathData="M38,41 L70,41 A13,13 0 0,1 70,67 L38,67 A13,13 0 0,1 38,41 Z" />
+        </group>
+    </group>
+
+    <!-- Two-tone capsule pill tilted at -45° (stays well inside the 66dp safe zone) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-45">
+
+        <!-- Right half (white) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,41 L70,41 A13,13 0 0,1 70,67 L54,67 Z" />
+
+        <!-- Left half (bright coral red) -->
+        <path
+            android:fillColor="#E53935"
+            android:pathData="M54,41 L38,41 A13,13 0 0,0 38,67 L54,67 Z" />
+
+        <!-- Subtle lower shading across the whole capsule for rounded depth -->
+        <group>
+            <clip-path
+                android:pathData="M38,41 L70,41 A13,13 0 0,1 70,67 L38,67 A13,13 0 0,1 38,41 Z" />
+            <path
+                android:fillColor="#1A0D2545"
+                android:pathData="M25,58 L83,58 L83,68 L25,68 Z" />
+        </group>
+
+        <!-- Glossy highlight on the red half -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M34.5,46.5 L49.5,46.5"
+            android:strokeWidth="3.2"
+            android:strokeColor="#66FFFFFF"
+            android:strokeLineCap="round" />
+
+        <!-- Subtle center seam -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M54,41 L54,67"
+            android:strokeWidth="1"
+            android:strokeColor="#22000000" />
+    </group>
+</vector>
